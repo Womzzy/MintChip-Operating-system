@@ -1,2 +1,3 @@
 # MintChip-Operating-system
 A custom fully bootable Operating System made by me
+Hi, im an 11 year old kid who likes programming, and earlier this week i started something i have been putting off for a very long time, to build a fully working operating system, its called MintChip OS, made it up BEFORE discovering linux mint :) I used grub for the bootloader and am writing it in my own python like kernel language, I used google gemini to help with some of the low level stuff but am writing a lot of it in ML (mintlang) I hope this project inspires you to make somthing yourself or just have fun with it :)

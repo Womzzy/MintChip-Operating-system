@@ -65,3 +65,5 @@ cd \boot
 	Ring 0	Inspects boot subsystem integrity and configuration.
 
 Security Commands (Not listed in help)Export to Sheets
+
+it says v.1 right now but its actually the 10nth version, ( v.01-v.1 )
